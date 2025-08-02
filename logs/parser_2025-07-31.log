@@ -1,0 +1,180 @@
+2025-07-31 11:03:00.233 | INFO     | __main__:main:34 - Парсер запущен
+2025-07-31 11:03:22.879 | INFO     | __main__:main:34 - Парсер запущен
+2025-07-31 11:03:26.717 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:03:26.820 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:03:26.991 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:03:32.407 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:03:37.087 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:03:37.212 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:03:37.213 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-07-31 11:03:40.795 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:03:42.313 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:03:42.313 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 11:03:55.439 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:03:55.532 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:03:55.661 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:03:58.356 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:04:03.967 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:04:04.092 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:04:04.093 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-07-31 11:04:07.685 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:04:09.430 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:04:09.431 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 11:04:18.908 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:04:19.020 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:04:19.166 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:04:22.949 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:04:29.904 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:04:30.033 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:04:30.034 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0
+2025-07-31 11:04:33.585 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:04:35.110 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:04:35.111 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 11:04:50.198 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:04:50.300 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:04:50.468 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:04:53.422 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:04:59.463 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:04:59.613 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:04:59.614 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0
+2025-07-31 11:05:04.444 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:05:06.051 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:05:06.052 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 11:05:21.251 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:05:21.370 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:05:21.509 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:05:26.069 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:05:31.134 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:05:31.254 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:05:31.255 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0
+2025-07-31 11:05:34.563 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:05:36.561 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:05:36.562 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 11:05:46.620 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:05:46.695 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:05:46.792 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:05:50.366 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:05:56.401 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:05:56.650 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:05:56.651 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0
+2025-07-31 11:06:00.090 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:06:02.130 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:06:02.130 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 11:06:15.671 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:06:15.787 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:06:15.927 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:06:21.205 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:06:26.933 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:06:27.057 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:06:27.057 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0
+2025-07-31 11:06:30.150 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:06:32.395 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:06:32.395 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 11:06:44.691 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:06:44.796 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:06:44.940 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:06:47.914 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:06:53.919 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:06:54.045 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:06:54.045 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0
+2025-07-31 11:06:57.737 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:06:59.395 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:06:59.396 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 11:07:12.961 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:07:13.043 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:07:13.143 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:07:16.049 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:07:20.919 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:07:21.045 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:07:21.046 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0
+2025-07-31 11:07:24.384 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:07:26.761 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:07:26.761 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 11:07:40.686 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:07:40.810 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:07:40.947 | INFO     | __main__:main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 11:07:43.695 | INFO     | track:insert:40 - шифр вставили
+2025-07-31 11:07:49.458 | INFO     | __main__:main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 11:07:49.590 | INFO     | track:get_href:168 - ссылка успешно получена
+2025-07-31 11:07:49.591 | INFO     | __main__:main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0
+2025-07-31 11:07:53.224 | INFO     | __main__:main:129 - кликнули
+2025-07-31 11:07:54.984 | INFO     | track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 11:07:54.985 | INFO     | __main__:main:143 - нажали на документы
+2025-07-31 23:33:05.880 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-07-31 23:34:23.685 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-07-31 23:34:48.640 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:34:48.910 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:34:49.255 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:34:53.872 | INFO     | download.track:insert:40 - шифр вставили
+2025-07-31 23:35:02.806 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 23:35:03.061 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-07-31 23:35:03.061 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/261c1d80-e48b-4ca4-a2a0-e36c9683fd94?showBackButton=true&competitionType=0
+2025-07-31 23:35:11.762 | INFO     | download.download_main:download_main:129 - кликнули
+2025-07-31 23:35:13.526 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 23:35:13.526 | INFO     | download.download_main:download_main:143 - нажали на документы
+2025-07-31 23:35:50.252 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:35:50.509 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:35:50.821 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:35:54.491 | INFO     | download.track:insert:40 - шифр вставили
+2025-07-31 23:36:02.900 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 23:36:03.718 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-07-31 23:36:03.718 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-07-31 23:36:16.034 | INFO     | download.download_main:download_main:129 - кликнули
+2025-07-31 23:36:17.853 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 23:36:17.857 | INFO     | download.download_main:download_main:143 - нажали на документы
+2025-07-31 23:36:50.315 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:36:50.548 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:36:50.866 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:36:53.627 | INFO     | download.track:insert:40 - шифр вставили
+2025-07-31 23:37:03.371 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 23:37:04.527 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-07-31 23:37:04.527 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0
+2025-07-31 23:37:15.868 | INFO     | download.download_main:download_main:129 - кликнули
+2025-07-31 23:37:17.770 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 23:37:17.771 | INFO     | download.download_main:download_main:143 - нажали на документы
+2025-07-31 23:37:49.028 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:37:49.338 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:37:49.593 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:37:54.276 | INFO     | download.track:insert:40 - шифр вставили
+2025-07-31 23:38:02.245 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 23:38:02.485 | ERROR    | download.track:get_href:170 - Ошибка при поучении селектора a.selection-head
+2025-07-31 23:38:10.552 | INFO     | download.download_main:download_main:160 - не удалось получить ссылку на документ
+2025-07-31 23:38:38.171 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:38:38.365 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:38:38.633 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:38:41.601 | INFO     | download.track:insert:40 - шифр вставили
+2025-07-31 23:38:49.964 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-07-31 23:38:50.313 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-07-31 23:38:50.314 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0
+2025-07-31 23:39:04.776 | INFO     | download.download_main:download_main:129 - кликнули
+2025-07-31 23:39:06.995 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 23:39:06.996 | INFO     | download.download_main:download_main:143 - нажали на документы
+2025-07-31 23:39:40.934 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:39:41.185 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:39:41.582 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:39:44.553 | INFO     | download.track:insert:40 - шифр вставили
+2025-07-31 23:39:50.257 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/
+2025-07-31 23:39:50.986 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-07-31 23:39:50.986 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/261c1d80-e48b-4ca4-a2a0-e36c9683fd94?showBackButton=true&competitionType=0
+2025-07-31 23:40:05.299 | INFO     | download.download_main:download_main:129 - кликнули
+2025-07-31 23:40:07.406 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 23:40:07.406 | INFO     | download.download_main:download_main:143 - нажали на документы
+2025-07-31 23:40:42.771 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:40:42.986 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:40:43.241 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:40:46.537 | INFO     | download.track:insert:40 - шифр вставили
+2025-07-31 23:40:51.577 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/
+2025-07-31 23:41:00.016 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-07-31 23:41:00.016 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0
+2025-07-31 23:41:15.596 | INFO     | download.download_main:download_main:129 - кликнули
+2025-07-31 23:41:17.723 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-07-31 23:41:17.724 | INFO     | download.download_main:download_main:143 - нажали на документы
+2025-07-31 23:42:03.352 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:42:03.604 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:42:03.989 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-07-31 23:42:07.307 | INFO     | download.track:insert:40 - шифр вставили
+2025-07-31 23:42:12.987 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/
+2025-07-31 23:42:18.147 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-07-31 23:42:18.148 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0
+2025-07-31 23:43:25.983 | ERROR    | parser_pdf.parser_main:parser_main:48 - Директория ../download/subsidies не существует
+2025-07-31 23:54:58.659 | ERROR    | parser_pdf.parser_main:parser_main:48 - Директория ../download/subsidies не существует
