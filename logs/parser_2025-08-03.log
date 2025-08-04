@@ -1,0 +1,910 @@
+2025-08-03 14:09:01.054 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-03 14:09:09.398 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 14:09:09.490 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 14:09:09.613 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 14:09:12.562 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 14:09:18.621 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 14:09:18.681 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-03 14:09:18.681 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-03 14:09:21.528 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 14:09:23.840 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 14:09:23.840 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 14:09:33.990 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 14:09:34.157 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 14:09:34.276 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 14:09:38.677 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 14:09:43.867 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 14:09:44.010 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-03 14:09:44.011 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-03 14:09:47.082 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 14:09:48.457 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 14:09:48.458 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 14:09:58.385 | INFO     | parser_pdf.parser_main:parser_main:119 - Найдено 2 файлов для обработки
+2025-08-03 14:09:58.385 | INFO     | parser_pdf.parser_main:parser_main:125 - Собираю все возможные названия полей...
+2025-08-03 14:09:58.882 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 14:09:58.883 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 14:09:58.883 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 14:09:58.883 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 14:09:58.883 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 14:09:58.887 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 14:09:58.887 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 14:09:58.887 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-03 14:09:58.887 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-03 14:09:58.887 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 14:09:58.887 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 14:09:58.887 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 14:09:58.888 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 14:09:58.888 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 14:09:58.897 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 14:09:58.898 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 14:09:58.898 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 14:09:58.898 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 14:09:58.908 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 14:09:58.909 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 14:09:58.922 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-03 14:09:58.923 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 14:09:58.923 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 14:09:58.935 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 14:09:58.936 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 14:09:58.937 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-03 14:09:58.937 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 14:09:58.944 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 14:09:58.957 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 14:09:58.957 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 14:09:58.969 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-03 14:09:59.372 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 14:09:59.373 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 14:09:59.373 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 14:09:59.373 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 14:09:59.373 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 14:09:59.373 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 14:09:59.374 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 14:09:59.379 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 14:09:59.379 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 14:09:59.379 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 14:09:59.379 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 14:09:59.380 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 14:09:59.385 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 14:09:59.386 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 14:09:59.386 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 14:09:59.386 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 14:09:59.397 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 14:09:59.398 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 14:09:59.408 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 14:09:59.408 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 14:09:59.419 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 14:09:59.420 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 14:09:59.420 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-03 14:09:59.421 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 14:09:59.421 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 14:09:59.437 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 14:09:59.437 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 14:09:59.438 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-03 14:09:59.458 | INFO     | parser_pdf.parser_main:parser_main:141 - Найдено 29 уникальных полей: ['Результаты предоставления субсидии', 'Порядок отзыва заявок', 'Срок заключения соглашения', 'Документация по отбору', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Предельный размер субсидии для одного получателя', 'Основания для отклонения заявок', 'Срок рассмотрения заявок', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Порядок предоставления участникам отбора разъяснений положений объявления о', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Наименование отбора', 'Количество победителей отбора', 'Порядок подачи заявок и требования к их содержанию и форме', 'Срок оценки заявок', 'Объем распределяемых средств в текущем отборе', 'Требования к участникам отбора', 'Организатор отбора', 'Способ отбора', 'Порядок отклонения заявок', 'Срок определения победителей отбора', 'Необходимо привлечение софинансирования', 'Информация о критериях и порядке оценки заявок', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Срок приема заявок', 'Срок размещения результатов отбора', 'Шифр отбора', 'Порядок внесения изменения в заявки']
+2025-08-03 14:09:59.459 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-0540-62294-1-0023
+2025-08-03 14:09:59.860 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 14:09:59.861 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 14:09:59.861 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 14:09:59.861 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 14:09:59.861 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 14:09:59.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 14:09:59.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 14:09:59.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-03 14:09:59.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-03 14:09:59.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 14:09:59.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 14:09:59.867 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 14:09:59.867 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 14:09:59.867 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 14:09:59.874 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 14:09:59.875 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 14:09:59.875 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 14:09:59.875 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 14:09:59.881 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 14:09:59.882 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 14:09:59.891 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-03 14:09:59.892 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 14:09:59.893 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 14:09:59.903 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 14:09:59.903 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 14:09:59.903 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-03 14:09:59.904 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 14:09:59.909 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 14:09:59.918 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 14:09:59.919 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 14:09:59.928 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-03 14:09:59.940 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-174-62687-2-0005
+2025-08-03 14:10:00.302 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 14:10:00.303 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 14:10:00.303 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 14:10:00.303 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 14:10:00.303 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 14:10:00.303 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 14:10:00.303 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 14:10:00.308 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 14:10:00.308 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 14:10:00.308 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 14:10:00.308 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 14:10:00.309 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 14:10:00.313 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 14:10:00.313 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 14:10:00.314 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 14:10:00.314 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 14:10:00.324 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 14:10:00.325 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 14:10:00.332 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 14:10:00.333 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 14:10:00.344 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 14:10:00.345 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 14:10:00.345 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-03 14:10:00.345 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 14:10:00.346 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 14:10:00.356 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 14:10:00.356 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 14:10:00.357 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-03 14:10:00.381 | INFO     | parser_pdf.parser_main:parser_main:196 - {'22-0540-62294-1-0023': 'https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1', '22-174-62687-2-0005': 'https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1'}
+2025-08-03 14:10:00.381 | INFO     | parser_pdf.parser_main:parser_main:199 - Добавляю ссылки из словаря (2 записей)
+2025-08-03 14:10:00.384 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 14:10:00.384 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 14:10:00.386 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:66 - Добавлено ссылок: 2 из 2 записей
+2025-08-03 14:10:00.561 | INFO     | parser_pdf.parser_main:parser_main:206 - Данные сохранены в файл parsed_subsidies_data.xlsx
+2025-08-03 14:10:00.562 | INFO     | parser_pdf.parser_main:parser_main:207 - Всего записей: 2
+2025-08-03 14:10:00.562 | INFO     | parser_pdf.parser_main:parser_main:208 - DataFrame имеет размер: (2, 32)
+2025-08-03 14:10:00.562 | INFO     | parser_pdf.parser_main:parser_main:211 - Колонки в DataFrame: ['Результаты предоставления субсидии', 'Порядок отзыва заявок', 'Срок заключения соглашения', 'Документация по отбору', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Предельный размер субсидии для одного получателя', 'Основания для отклонения заявок', 'Срок рассмотрения заявок', 'Порядок предоставления участникам отбора разъяснений положений объявления о', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Наименование отбора', 'Количество победителей отбора', 'Порядок подачи заявок и требования к их содержанию и форме', 'Срок оценки заявок', 'Объем распределяемых средств в текущем отборе', 'Организатор отбора', 'Способ отбора', 'Порядок отклонения заявок', 'Срок определения победителей отбора', 'Необходимо привлечение софинансирования', 'Информация о критериях и порядке оценки заявок', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Срок приема заявок', 'Срок размещения результатов отбора', 'Шифр отбора', 'Порядок внесения изменения в заявки', 'source_file', 'file_path', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Требования к участникам отбора', 'ссылка']
+2025-08-03 14:10:00.563 | INFO     | parser_pdf.parser_main:parser_main:214 - Первые строки данных:
+2025-08-03 14:10:11.894 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 14:10:11.894 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 14:10:11.903 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:66 - Добавлено ссылок: 98 из 98 записей
+2025-08-03 19:25:40.725 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-03 19:25:46.913 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:25:46.985 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:25:47.075 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:25:50.086 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 19:25:55.289 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 19:25:55.359 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-03 19:25:55.359 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-03 19:25:57.828 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 19:25:59.217 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 19:25:59.217 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 19:26:11.723 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:26:11.790 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:26:11.887 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:26:14.386 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 19:26:21.172 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 19:26:21.301 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-03 19:26:21.302 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-03 19:26:23.781 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 19:26:25.027 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 19:26:25.028 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 19:26:32.110 | ERROR    | parser_pdf.parser_main:parser_main:92 - В директории subsidies не найдено PDF файлов
+2025-08-03 19:26:39.988 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 19:26:39.991 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 19:26:40.002 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:66 - Добавлено ссылок: 98 из 98 записей
+2025-08-03 19:37:10.332 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-03 19:37:16.531 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:37:16.604 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:37:16.734 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:37:19.069 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 19:37:24.170 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 19:37:24.232 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 19:37:24.233 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-03 19:37:26.306 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 19:37:28.078 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 19:37:28.078 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 19:37:42.208 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:37:42.283 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:37:42.405 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 19:37:45.823 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 19:37:50.788 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 19:37:50.850 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 19:37:50.851 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-03 19:37:53.357 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 19:37:55.137 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 19:37:55.138 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 19:38:02.715 | INFO     | parser_pdf.parser_main:parser_main:119 - Найдено 4 файлов для обработки
+2025-08-03 19:38:02.715 | INFO     | parser_pdf.parser_main:parser_main:125 - Собираю все возможные названия полей...
+2025-08-03 19:38:03.273 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 19:38:03.274 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 19:38:03.274 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 19:38:03.274 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 19:38:03.274 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 19:38:03.280 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 19:38:03.281 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 19:38:03.281 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-03 19:38:03.281 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-03 19:38:03.281 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 19:38:03.282 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 19:38:03.282 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 19:38:03.282 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 19:38:03.282 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 19:38:03.292 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 19:38:03.293 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 19:38:03.293 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 19:38:03.293 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 19:38:03.304 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 19:38:03.305 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 19:38:03.315 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-03 19:38:03.316 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 19:38:03.316 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 19:38:03.325 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 19:38:03.325 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 19:38:03.326 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-03 19:38:03.326 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 19:38:03.332 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 19:38:03.346 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 19:38:03.347 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 19:38:03.361 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-03 19:38:03.807 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 19:38:03.807 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 19:38:03.807 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 19:38:03.807 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 19:38:03.807 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 19:38:03.811 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 19:38:03.811 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 19:38:03.811 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-03 19:38:03.812 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-03 19:38:03.812 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 19:38:03.812 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 19:38:03.812 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 19:38:03.812 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 19:38:03.812 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 19:38:03.819 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 19:38:03.819 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 19:38:03.820 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 19:38:03.820 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 19:38:03.827 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 19:38:03.827 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 19:38:03.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-03 19:38:03.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 19:38:03.835 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 19:38:03.846 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 19:38:03.846 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 19:38:03.847 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-03 19:38:03.847 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 19:38:03.854 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 19:38:03.862 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 19:38:03.862 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 19:38:03.869 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-03 19:38:04.263 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 19:38:04.263 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 19:38:04.263 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 19:38:04.264 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 19:38:04.264 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 19:38:04.264 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 19:38:04.264 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 19:38:04.271 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 19:38:04.272 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 19:38:04.272 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 19:38:04.272 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 19:38:04.272 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 19:38:04.279 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 19:38:04.279 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 19:38:04.279 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 19:38:04.279 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 19:38:04.292 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 19:38:04.292 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 19:38:04.305 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 19:38:04.305 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 19:38:04.319 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 19:38:04.320 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 19:38:04.320 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-03 19:38:04.321 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 19:38:04.321 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 19:38:04.339 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 19:38:04.339 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 19:38:04.339 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-03 19:38:04.727 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 19:38:04.727 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 19:38:04.727 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 19:38:04.727 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 19:38:04.727 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 19:38:04.728 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 19:38:04.728 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 19:38:04.734 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 19:38:04.734 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 19:38:04.734 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 19:38:04.734 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 19:38:04.734 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 19:38:04.739 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 19:38:04.739 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 19:38:04.739 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 19:38:04.739 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 19:38:04.745 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 19:38:04.745 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 19:38:04.752 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 19:38:04.752 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 19:38:04.759 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 19:38:04.759 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 19:38:04.759 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-03 19:38:04.759 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 19:38:04.760 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 19:38:04.767 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 19:38:04.768 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 19:38:04.768 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-03 19:38:04.780 | INFO     | parser_pdf.parser_main:parser_main:141 - Найдено 29 уникальных полей: ['Срок заключения соглашения', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Способ отбора', 'Предельный размер субсидии для одного получателя', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Порядок отклонения заявок', 'Документация по отбору', 'Количество победителей отбора', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Необходимо привлечение софинансирования', 'Требования к участникам отбора', 'Шифр отбора', 'Порядок предоставления участникам отбора разъяснений положений объявления о', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Информация о критериях и порядке оценки заявок', 'Объем распределяемых средств в текущем отборе', 'Организатор отбора', 'Порядок подачи заявок и требования к их содержанию и форме', 'Наименование отбора', 'Срок размещения результатов отбора', 'Результаты предоставления субсидии', 'Срок определения победителей отбора', 'Срок оценки заявок', 'Порядок отзыва заявок', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Порядок внесения изменения в заявки', 'Основания для отклонения заявок', 'Срок рассмотрения заявок', 'Срок приема заявок']
+2025-08-03 19:38:04.780 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-0540-62294-1-0023
+2025-08-03 19:38:05.173 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 19:38:05.174 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 19:38:05.174 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 19:38:05.174 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 19:38:05.174 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 19:38:05.181 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 19:38:05.182 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 19:38:05.182 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-03 19:38:05.182 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-03 19:38:05.182 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 19:38:05.182 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 19:38:05.183 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 19:38:05.183 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 19:38:05.183 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 19:38:05.191 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 19:38:05.192 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 19:38:05.192 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 19:38:05.192 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 19:38:05.202 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 19:38:05.203 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 19:38:05.214 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-03 19:38:05.214 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 19:38:05.215 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 19:38:05.227 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 19:38:05.227 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 19:38:05.227 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-03 19:38:05.228 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 19:38:05.235 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 19:38:05.245 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 19:38:05.246 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 19:38:05.260 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-03 19:38:05.281 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-0540-62294-1-0023.pdf
+2025-08-03 19:38:05.681 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 19:38:05.682 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 19:38:05.682 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 19:38:05.682 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 19:38:05.682 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 19:38:05.686 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 19:38:05.686 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 19:38:05.686 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-03 19:38:05.686 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-03 19:38:05.686 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 19:38:05.686 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 19:38:05.686 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 19:38:05.686 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 19:38:05.686 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 19:38:05.692 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 19:38:05.692 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 19:38:05.692 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 19:38:05.693 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 19:38:05.698 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 19:38:05.698 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 19:38:05.703 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-03 19:38:05.703 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 19:38:05.704 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 19:38:05.710 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 19:38:05.710 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 19:38:05.710 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-03 19:38:05.711 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 19:38:05.714 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 19:38:05.720 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 19:38:05.721 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 19:38:05.728 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-03 19:38:05.735 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-174-62687-2-0005
+2025-08-03 19:38:06.115 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 19:38:06.115 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 19:38:06.115 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 19:38:06.115 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 19:38:06.116 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 19:38:06.116 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 19:38:06.116 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 19:38:06.121 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 19:38:06.122 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 19:38:06.122 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 19:38:06.122 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 19:38:06.122 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 19:38:06.128 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 19:38:06.128 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 19:38:06.128 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 19:38:06.128 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 19:38:06.136 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 19:38:06.137 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 19:38:06.146 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 19:38:06.146 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 19:38:06.156 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 19:38:06.157 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 19:38:06.157 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-03 19:38:06.157 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 19:38:06.157 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 19:38:06.171 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 19:38:06.171 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 19:38:06.172 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-03 19:38:06.187 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-174-62687-2-0005.pdf
+2025-08-03 19:38:06.541 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-03 19:38:06.541 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-03 19:38:06.541 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-03 19:38:06.541 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-03 19:38:06.542 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-03 19:38:06.542 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-03 19:38:06.542 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-03 19:38:06.545 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-03 19:38:06.545 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-03 19:38:06.545 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-03 19:38:06.545 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-03 19:38:06.545 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-03 19:38:06.549 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-03 19:38:06.549 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-03 19:38:06.549 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-03 19:38:06.549 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-03 19:38:06.555 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-03 19:38:06.555 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-03 19:38:06.560 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-03 19:38:06.560 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-03 19:38:06.568 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-03 19:38:06.569 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-03 19:38:06.569 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-03 19:38:06.569 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-03 19:38:06.570 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-03 19:38:06.580 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-03 19:38:06.581 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-03 19:38:06.581 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-03 19:38:06.598 | INFO     | parser_pdf.parser_main:parser_main:196 - {'22-0540-62294-1-0023': 'https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1', '22-174-62687-2-0005': 'https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1'}
+2025-08-03 19:38:06.599 | INFO     | parser_pdf.parser_main:parser_main:199 - Добавляю ссылки из словаря (2 записей)
+2025-08-03 19:38:06.601 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 19:38:06.602 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 19:38:06.603 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 19:38:06.603 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 19:38:06.604 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:66 - Добавлено ссылок: 4 из 4 записей
+2025-08-03 19:38:06.770 | INFO     | parser_pdf.parser_main:parser_main:206 - Данные сохранены в файл parsed_subsidies_data.xlsx
+2025-08-03 19:38:06.771 | INFO     | parser_pdf.parser_main:parser_main:207 - Всего записей: 4
+2025-08-03 19:38:06.772 | INFO     | parser_pdf.parser_main:parser_main:208 - DataFrame имеет размер: (4, 32)
+2025-08-03 19:38:06.772 | INFO     | parser_pdf.parser_main:parser_main:211 - Колонки в DataFrame: ['Срок заключения соглашения', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Способ отбора', 'Предельный размер субсидии для одного получателя', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Порядок отклонения заявок', 'Документация по отбору', 'Количество победителей отбора', 'Необходимо привлечение софинансирования', 'Шифр отбора', 'Порядок предоставления участникам отбора разъяснений положений объявления о', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Информация о критериях и порядке оценки заявок', 'Объем распределяемых средств в текущем отборе', 'Организатор отбора', 'Порядок подачи заявок и требования к их содержанию и форме', 'Наименование отбора', 'Срок размещения результатов отбора', 'Результаты предоставления субсидии', 'Срок определения победителей отбора', 'Срок оценки заявок', 'Порядок отзыва заявок', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Порядок внесения изменения в заявки', 'Основания для отклонения заявок', 'Срок рассмотрения заявок', 'Срок приема заявок', 'source_file', 'file_path', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Требования к участникам отбора', 'ссылка']
+2025-08-03 19:38:06.773 | INFO     | parser_pdf.parser_main:parser_main:214 - Первые строки данных:
+2025-08-03 19:38:14.031 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 19:38:14.034 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 19:38:14.045 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:66 - Добавлено ссылок: 98 из 98 записей
+2025-08-03 21:10:21.730 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-03 21:10:30.608 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:10:30.707 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:10:30.867 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:10:34.994 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:10:40.943 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:10:41.010 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:10:41.011 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-03 21:10:44.135 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:10:45.866 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:10:45.866 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:10:56.868 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:10:56.999 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:10:57.230 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:11:00.311 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:11:05.865 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:11:05.946 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:11:05.946 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-03 21:11:10.007 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:11:11.924 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:11:11.925 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:11:33.108 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:11:33.111 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:11:35.854 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:11:35.855 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:13:33.085 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-03 21:13:39.032 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:13:39.114 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:13:39.254 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:13:41.699 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:13:47.454 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:13:47.510 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:13:47.511 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-03 21:13:50.186 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:13:51.486 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:13:51.486 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:14:05.214 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:14:05.294 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:14:05.497 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:14:09.096 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:14:14.196 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:14:14.256 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:14:14.256 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-03 21:14:16.844 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:14:18.724 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:14:18.725 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:14:32.083 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:14:32.162 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:14:32.287 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:14:36.198 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:14:42.372 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:14:42.432 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:14:42.433 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0
+2025-08-03 21:14:44.760 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:14:46.206 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:14:46.206 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:14:57.984 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:14:58.073 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:14:58.228 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:15:02.000 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:15:08.008 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:15:08.061 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:15:08.062 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0
+2025-08-03 21:15:10.613 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:15:12.031 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:15:12.031 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:15:24.045 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:15:24.118 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:15:24.270 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:15:29.188 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:15:35.338 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:15:35.390 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:15:35.391 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0
+2025-08-03 21:15:37.821 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:15:39.635 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:15:39.635 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:15:54.304 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:15:54.381 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:15:54.524 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:15:57.014 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:16:01.978 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:16:02.060 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:16:02.060 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0
+2025-08-03 21:16:04.572 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:16:05.900 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:16:05.901 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:16:16.905 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:16:16.985 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:16:17.113 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:16:22.135 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:16:26.507 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:16:26.564 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:16:26.565 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0
+2025-08-03 21:16:28.974 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:16:30.790 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:16:30.790 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:16:45.157 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:16:45.249 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:16:45.393 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:16:47.744 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:16:54.266 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:16:54.326 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:16:54.326 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0
+2025-08-03 21:16:56.970 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:16:58.576 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:16:58.576 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:17:13.304 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:17:13.385 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:17:13.518 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:17:17.478 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:17:24.284 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:17:24.370 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:17:24.370 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0
+2025-08-03 21:17:26.667 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:17:28.176 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:17:28.176 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:17:39.128 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:17:39.224 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:17:39.351 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:17:42.851 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:17:47.662 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:17:47.735 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:17:47.736 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0
+2025-08-03 21:17:50.007 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:17:51.653 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:17:51.653 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:18:10.081 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:10.081 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:10.082 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-073-60071-1-0019: https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:10.082 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0008: https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:10.083 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-68866-1-0236: https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:10.085 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64320-2-0017: https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:10.086 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0006: https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:10.087 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64160-1-0009: https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:10.088 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0001: https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:10.090 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-730-65411-1-0002: https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.851 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.852 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.852 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-073-60071-1-0019: https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.852 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0008: https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.853 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-68866-1-0236: https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.853 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64320-2-0017: https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.853 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0006: https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.853 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64160-1-0009: https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.854 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0001: https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:18:11.854 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-730-65411-1-0002: https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:25:10.145 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-03 21:25:17.724 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:25:17.819 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:25:18.007 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:25:23.203 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:25:28.241 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:25:28.381 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:25:28.382 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-03 21:25:31.701 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:25:32.980 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:25:32.980 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:25:45.386 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:25:45.521 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:25:45.730 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:25:49.048 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:25:53.689 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:25:53.861 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:25:53.861 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-03 21:25:57.068 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:25:59.319 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:25:59.319 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:26:13.054 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:26:13.225 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:26:13.448 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:26:16.540 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:26:23.010 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:26:23.072 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:26:23.072 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0
+2025-08-03 21:26:25.902 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:26:27.931 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:26:27.932 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:26:40.635 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:26:40.855 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:26:41.021 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:26:44.635 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:26:50.249 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:26:50.312 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:26:50.312 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0
+2025-08-03 21:26:53.476 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:26:55.612 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:26:55.612 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:27:09.685 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:27:09.811 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:27:09.993 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:27:12.971 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:27:17.592 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:27:17.727 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:27:17.728 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0
+2025-08-03 21:27:21.055 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:27:22.516 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:27:22.516 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:27:35.945 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:27:36.186 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:27:36.369 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:27:38.804 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:27:45.851 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:27:45.989 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:27:45.990 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0
+2025-08-03 21:27:49.278 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:27:51.204 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:27:51.205 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:28:04.432 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:28:04.557 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:28:04.746 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:28:08.733 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:28:13.715 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:28:13.780 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:28:13.781 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0
+2025-08-03 21:28:16.673 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:28:18.179 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:28:18.179 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:28:32.196 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:28:32.306 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:28:32.471 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:28:36.265 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:28:41.831 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:28:41.978 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:28:41.979 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0
+2025-08-03 21:28:45.290 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:28:46.706 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:28:46.706 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:29:01.618 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:29:01.716 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:29:01.889 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:29:06.657 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:29:11.389 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:29:11.535 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:29:11.536 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0
+2025-08-03 21:29:14.342 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:29:16.298 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:29:16.298 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:29:28.537 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:29:28.676 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:29:28.858 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 21:29:34.111 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 21:29:39.710 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 21:29:39.858 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 21:29:39.859 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0
+2025-08-03 21:29:43.312 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 21:29:44.713 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 21:29:44.713 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 21:30:01.443 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:01.443 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:01.444 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-073-60071-1-0019: https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:01.445 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0008: https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:01.446 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-68866-1-0236: https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:01.447 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64320-2-0017: https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:01.448 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0006: https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:01.450 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64160-1-0009: https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:01.452 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0001: https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:01.454 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-730-65411-1-0002: https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.387 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.387 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.388 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-073-60071-1-0019: https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.388 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0008: https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.389 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-68866-1-0236: https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.389 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64320-2-0017: https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.390 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0006: https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.390 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64160-1-0009: https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.391 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0001: https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 21:30:15.391 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-730-65411-1-0002: https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:35:23.948 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-03 22:35:33.492 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:35:33.586 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:35:33.769 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:35:37.264 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:35:44.379 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:35:44.520 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:35:44.520 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-03 22:35:47.771 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:35:49.202 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:35:49.202 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:36:04.408 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:36:04.504 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:36:04.682 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:36:08.830 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:36:15.262 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:36:15.393 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:36:15.394 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-03 22:36:18.332 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:36:19.951 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:36:19.952 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:36:32.469 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:36:32.565 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:36:32.740 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:36:37.692 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:36:42.557 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:36:42.693 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:36:42.694 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0
+2025-08-03 22:36:46.092 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:36:48.113 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:36:48.114 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:37:01.027 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:37:01.147 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:37:01.317 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:37:05.432 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:37:12.290 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:37:12.352 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:37:12.352 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0
+2025-08-03 22:37:15.863 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:37:17.329 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:37:17.329 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:37:27.007 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:37:27.142 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:37:27.354 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:37:31.438 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:37:37.227 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:37:37.356 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:37:37.357 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0
+2025-08-03 22:37:41.069 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:37:43.171 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:37:43.171 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:37:58.530 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:37:58.630 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:37:58.786 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:38:02.949 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:38:08.518 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:38:08.660 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:38:08.662 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0
+2025-08-03 22:38:11.795 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:38:14.172 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:38:14.172 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:38:27.748 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:38:27.853 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:38:28.076 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:38:30.891 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:38:36.045 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:38:36.167 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:38:36.167 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0
+2025-08-03 22:38:39.942 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:38:41.426 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:38:41.426 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:38:55.454 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:38:55.665 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:38:55.857 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:39:00.600 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:39:06.782 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:39:06.916 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:39:06.917 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0
+2025-08-03 22:39:10.415 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:39:11.982 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:39:11.982 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:39:24.459 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:39:24.655 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:39:24.972 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:39:28.705 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:39:34.761 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:39:34.895 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:39:34.895 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0
+2025-08-03 22:39:38.647 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:39:40.803 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:39:40.804 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:39:55.479 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:39:55.689 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:39:55.870 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 22:39:58.441 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 22:40:03.236 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 22:40:03.390 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 22:40:03.391 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0
+2025-08-03 22:40:06.322 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 22:40:08.580 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 22:40:08.580 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 22:40:30.144 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:30.145 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:30.145 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-073-60071-1-0019: https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:30.146 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0008: https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:30.146 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-68866-1-0236: https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:30.147 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64320-2-0017: https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:30.148 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0006: https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:30.148 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64160-1-0009: https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:30.151 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0001: https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:30.152 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-730-65411-1-0002: https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.528 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.529 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.529 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-073-60071-1-0019: https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.530 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0008: https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.530 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-68866-1-0236: https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.530 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64320-2-0017: https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.531 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0006: https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.532 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-64160-1-0009: https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.532 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0001: https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 22:40:44.533 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-730-65411-1-0002: https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:50:29.695 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-03 23:50:36.762 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:50:36.886 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:50:37.054 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:50:41.679 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 23:50:47.863 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 23:50:47.946 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 23:50:47.946 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-03 23:50:50.988 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 23:50:52.628 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 23:50:52.629 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 23:51:06.753 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:51:06.847 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:51:06.996 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:51:11.627 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 23:51:17.126 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 23:51:17.257 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 23:51:17.257 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-03 23:51:20.138 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 23:51:21.556 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 23:51:21.557 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 23:51:36.860 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:51:36.953 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:51:37.102 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:51:41.017 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 23:51:47.344 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 23:51:47.419 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 23:51:47.420 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0
+2025-08-03 23:51:50.315 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 23:51:52.210 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 23:51:52.210 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 23:52:05.896 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:52:06.003 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:52:06.215 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:52:09.846 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 23:52:16.121 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 23:52:16.250 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 23:52:16.251 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0
+2025-08-03 23:52:19.282 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 23:52:20.975 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 23:52:20.976 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 23:52:34.560 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:52:34.652 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:52:34.789 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-03 23:52:39.733 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-03 23:52:45.263 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-03 23:52:45.390 | INFO     | download.track:get_href:175 - ссылка успешно получена
+2025-08-03 23:52:45.390 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0
+2025-08-03 23:52:48.576 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-03 23:52:50.829 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-03 23:52:50.830 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-03 23:53:07.684 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:53:07.684 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:53:07.685 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-073-60071-1-0019: https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:53:07.685 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0008: https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:53:07.685 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-68866-1-0236: https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:53:14.638 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:53:14.638 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:53:14.638 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-073-60071-1-0019: https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:53:14.639 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-095-62412-1-0008: https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0&tab=1
+2025-08-03 23:53:14.639 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:33 - Добавлена ссылка для шифра 22-107-68866-1-0236: https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0&tab=1

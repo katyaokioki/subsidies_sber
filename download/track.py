@@ -128,20 +128,27 @@ def download_doc(wait, driver):
 
 def move_all_pdfs(source_dir, target_dir, filename):
     """
-    Перемещает все PDF-файлы из source_dir в target_dir.
+    Перемещает файл filename из source_dir в target_dir, добавляя расширение '.pdf' к имени файла в целевой папке.
     Если папки назначения нет, она создаётся.
     """
-    # Создаём папку назначения, если её нет
     os.makedirs(target_dir, exist_ok=True)
 
-    # Перебираем все файлы в исходной папке
     for name in os.listdir(source_dir):
         if name.lower() == filename.lower():
             src_path = os.path.join(source_dir, name)
-            dst_path = os.path.join(target_dir, name)
+
+            # Формируем новое имя файла с добавлением .pdf, если отсутствует
+            base, ext = os.path.splitext(name)
+            if ext.lower() != '.pdf':
+                new_name = base + '.pdf'
+            else:
+                new_name = name
+
+            dst_path = os.path.join(target_dir, new_name)
+
             if os.path.isfile(src_path):
                 shutil.move(src_path, dst_path)
-                print(f'Перемещён: {name}')
+                print(f'Перемещён: {name} -> {new_name}')
         else:
             print(f'Не перемещаем: {name}')
 

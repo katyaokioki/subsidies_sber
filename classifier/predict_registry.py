@@ -5,6 +5,7 @@ import joblib
 import os
 from sklearn.feature_extraction.text import TfidfVectorizer
 from classifier.improved_models import ImprovedNN, NatashaPreprocessor
+from parser_pdf.parser_main import add_links_to_dataframe
 
 class RegistryClassifier:
     def __init__(self, models_dir='models'):
@@ -68,7 +69,7 @@ class RegistryClassifier:
         combined_text = processed_org + ' ' + processed_name
         return combined_text
     
-    def classify_registry(self, registry_file, output_file=None):
+    def classify_registry(self, a, registry_file, output_file=None):
         """
         Классифицирует данные из реестра отборов
         
@@ -158,6 +159,7 @@ class RegistryClassifier:
         if output_file is None:
             output_file = registry_file.replace('.xlsx', '_classified.xlsx')
         
+        add_links_to_dataframe(final_df, a)
         final_df.to_excel(output_file, index=False)
         print(f"\n💾 Результаты сохранены в: {output_file}")
         
@@ -210,7 +212,7 @@ class RegistryClassifier:
         return summary
 
 
-def predict_main():
+def predict_main(a):
     """Основная функция для классификации реестра"""
     
     # Инициализируем классификатор
@@ -236,7 +238,7 @@ def predict_main():
         print(f"📁 Найден файл реестра: {registry_file}")
         
         # Классифицируем реестр
-        results = classifier.classify_registry(registry_file)
+        results = classifier.classify_registry(a, registry_file)
         
         if results is not None:
             print("\n✅ Классификация завершена успешно!")

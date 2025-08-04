@@ -8,6 +8,9 @@ import os
 from email_config import *
 import numpy as np
 import re
+from datetime import datetime
+
+today_str = datetime.now().strftime("%d-%m-%y")
 def is_proper_noun(word):
     if word == 'Российская' or word == 'Российской' or word == 'Российского' or word == 'Российского':
         return True
@@ -57,11 +60,11 @@ def good_subsidies(df, id):
     name = df.loc[df['Шифр отбора'] == str(id), 'Полное наименование отбора'].values
     
     if len(name) <=1:
-        name = df.loc[df['Шифр отбора'] == str(id), 'Наименование отбора'].values 
+        name = df.loc[df['Шифр отбора'] == str(id), 'Полное наименование отбора'].values 
 
-    treb = df.loc[df['Шифр отбора'] == str(id), 'Требования к участникам отбора'].values
-    org = df.loc[df['Шифр отбора'] == str(id), 'Организатор отбора'].values
-    deadline = df.loc[df['Шифр отбора'] == str(id), 'Срок приема заявок'].values
+    treb = df.loc[df['Шифр отбора'] == str(id), 'requirements'].values
+    org = df.loc[df['Шифр отбора'] == str(id), 'Организация, предоставляющая субсидию'].values
+    deadline = df.loc[df['Шифр отбора'] == str(id), 'Дата окончания приема заявок'].values
     print(name, treb, org, deadline)
     # Убираем лишние символы из массивов
     name = name[0] if len(name) > 0 else "Не указано"
@@ -69,11 +72,16 @@ def good_subsidies(df, id):
     org = org[0] if len(org) > 0 else "Не указано"
     deadline = deadline[0] if len(deadline) > 0 else "Не указано"
 
-    html_split = split_text_on_capital_non_proper(treb)
-    html_list = "<ul>\n"
-    for sentence in html_split:
-        html_list += f"  <li>{sentence}</li>\n"
-    html_list += "</ul>"
+    try:
+        html_split = split_text_on_capital_non_proper(treb)
+        html_list = "<ul>\n"
+        for sentence in html_split:
+            html_list += f"  <li>{sentence}</li>\n"
+        html_list += "</ul>"
+    except Exception as e:
+        print(f'Ошибка при обработке требований для {id}: {e}')
+        print(f'treb: {treb}')
+        html_list = f"<p>{treb}</p>"
     
     # Создаем HTML-форматированный текст
     html_text = f"""
@@ -122,53 +130,75 @@ def good_subsidies(df, id):
     
     return html_text
 
-def statistic(df):
-    """Формирует статистику по субсидиям"""
-    count_good = (df['prediction_code'] == 1).sum()
-    count_bad = (df['prediction_code'] == 0).sum()
-    total = len(df)
-    print(count_good, count_bad, total)
-    
+def statistic(db):
+    count_good = (db['prediction_code'] == 1).sum()
+    count_bad = (db['prediction_code'] == 0).sum()
+
+    good_subsidies = list(zip(
+        db.loc[db['prediction_code'] == 1, 'Полное наименование отбора'],
+        db.loc[db['prediction_code'] == 1, 'Шифр отбора'].astype(str)
+    ))
+
+    bad_subsidies = list(zip(
+        db.loc[db['prediction_code'] == 0, 'Полное наименование отбора'],
+        db.loc[db['prediction_code'] == 0, 'Шифр отбора'].astype(str)
+    ))
+
+    def to_html_list(items, links_df):
+        if not items:
+            return "<p>Список пуст</p>"
+        list_items = ""
+        for name, shifr in items:
+            url_series = links_df.loc[links_df['Шифр отбора'] == shifr, 'ссылка']
+            url = url_series.iloc[0] if not url_series.empty else '#'
+            list_items += f'<li>{name} <a href = {url}>ссылка</a></li>'
+        return f"<ul>{list_items}</ul>"
+
+    good_html_list = to_html_list(good_subsidies, db)
+    bad_html_list = to_html_list(bad_subsidies, db)
+
     html_text = f"""
     <html>
     <head>
         <style>
             body {{ font-family: Arial, sans-serif; margin: 20px; }}
             .header {{ background-color: #e8f5e8; padding: 15px; border-radius: 5px; margin-bottom: 20px; }}
-            .stats {{ display: flex; justify-content: space-around; margin: 20px 0; }}
-            .stat-box {{ background-color: #f8f9fa; padding: 15px; border-radius: 5px; text-align: center; }}
+            .stats {{ margin: 20px 0; }}
+            .stat-box {{ background-color: #f8f9fa; padding: 15px; border-radius: 5px; text-align: center; margin-bottom: 20px; width: 100%; }}
             .good {{ color: #28a745; }}
             .bad {{ color: #dc3545; }}
-            .total {{ color: #007bff; }}
+            ul {{ text-align: left; margin-top: 10px; padding-left: 20px; }}
         </style>
     </head>
     <body>
         <div class="header">
-            <h2>📊 Итоги парсинга субсидий</h2>
+            <h2>📊 Отчет по субсидиям от {today_str}</h2>
         </div>
         
-        <p>Доброе утро, уважаемые коллеги!</p>
-        <p>Направляю итоги парсинга сайта <a href="https://promote.budget.gov.ru/">https://promote.budget.gov.ru/</a></p>
+        <p>Здравствуйте, уважаемые коллеги!</p>
+        <p>На сайте <a href="https://promote.budget.gov.ru/">https://promote.budget.gov.ru/</a> найдены следующие субсидии:</p>
         
         <div class="stats">
             <div class="stat-box">
                 <h3 class="good">✅ Подходящих субсидий</h3>
                 <h2>{count_good}</h2>
+                {good_html_list}
             </div>
             <div class="stat-box">
                 <h3 class="bad">❌ Неподходящих субсидий</h3>
                 <h2>{count_bad}</h2>
-            </div>
-            <div class="stat-box">
-                <h3 class="total">📈 Всего обработано</h3>
-                <h2>{total}</h2>
+                {bad_html_list}
             </div>
         </div>
     </body>
     </html>
     """
-    
+
     return html_text
+
+
+
+
 
 def bad_subsidies(df):
     """Формирует список неподходящих субсидий"""
@@ -258,7 +288,7 @@ def send_email(subject, html_content, to_email, smtp_server=SMTP_SERVER, smtp_po
         print(f"❌ Ошибка при отправке письма: {e}")
         return False
 
-def send_three_emails(df, target_email):
+def send_three_emails(df, target_email, pars):
     """Отправляет три типа писем"""
     
     # Письмо 1: Информация о конкретной субсидии
@@ -271,7 +301,7 @@ def send_three_emails(df, target_email):
     )
     
     # Письмо 2: Статистика
-    html_content_2 = statistic(df)
+    html_content_2 = statistic(df, pars)
     send_email(
         subject="Статистика по субсидиям",
         html_content=html_content_2,
@@ -287,8 +317,8 @@ def send_three_emails(df, target_email):
     )
 
 # Загрузка данных
-df = pd.read_excel('parsed_subsidies_data.xlsx')
-cl = pd.read_excel('./Реестр отборов_classified.xlsx')
+# df = pd.read_excel('parsed_subsidies_data.xlsx')
+# cl = pd.read_excel('./Реестр отборов_classified.xlsx')
 
 # Пример использования
 if __name__ == "__main__":
@@ -296,7 +326,7 @@ if __name__ == "__main__":
     target_email = RECIPIENT_EMAIL
     
     # Отправка трех писем
-    send_three_emails(cl, target_email)
+    send_three_emails(cl, target_email, df)
     
     # Для тестирования можно посмотреть на форматированный текст
     # print(good_subsidies(df, '22-0540-62294-1-0023'))

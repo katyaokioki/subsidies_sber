@@ -25,7 +25,7 @@ def download_main():
     'Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:106.0) Gecko/20100101 Firefox/106.0',
     'Mozilla/5.0 (Macintosh; Intel Mac OS X 10.13; rv:79.0) Gecko/20100101 Firefox/79.0'
 ]
-
+    shifr = {}
     
     options = Options()
     user_agent = get_random_user_agent()
@@ -35,7 +35,7 @@ def download_main():
     wait = WebDriverWait(driver, 10)
 
 
-    df = pd.read_excel('Реестр отборов.xlsx')
+    df = pd.read_excel('Реестр отборов.xlsx').head(5)
 
     # Получаем список значений из первого столбца
     first_column = df.iloc[:10, 0].tolist()
@@ -127,6 +127,8 @@ def download_main():
                 status = False
             else:
                 logger.info('кликнули')
+                url = driver.current_url
+                shifr[value] = url
         # try:
         #     multy = wait.until(EC.presence_of_all_elements_located((By.CSS_SELECTOR, 'div.minfin-accordion__head.ng-tns-c2067363559-1')))
         #     links = [el.get_attribute('href') for el in multy]
@@ -154,6 +156,7 @@ def download_main():
         # скачиваем документ
         if href and status:
             filename = downl(href, value)
+            filename_pdf = filename+'.pdf'
             if not(filename):
                 status = False
         else:
@@ -171,6 +174,8 @@ def download_main():
     downloads_path = os.path.expanduser('./')  
     my_folder = os.path.abspath('./subsidies')
     move_all_pdfs(downloads_path, my_folder, filename)
+
+    return shifr
 
 # if __name__ == "__main__":
 #     main()

@@ -1,17 +1,27 @@
-# Конфигурация для отправки email
-# Замените на ваши реальные данные
+# Конфигурация email
+SMTP_SERVER = 'smtp.mail.ru'
+SMTP_PORT = 465
+SENDER_EMAIL = "samcon_7249@mail.ru"
+APP_PASSWORD = "fz4NtE2P7RMQ3vSOd8jQ"
 
-# Настройки SMTP для mail.ru
-SMTP_SERVER = "smtp.mail.ru"
-SMTP_PORT = 587
+# Список получателей
+RECIPIENTS = [
+    "viatkina.kati@yandex.ru",
+    "example1@mail.ru",
+    "example2@gmail.com"
+]
 
-# Ваши учетные данные (замените на реальные)
-SENDER_EMAIL = "your_email@mail.ru"  # Замените на ваш email
-SENDER_PASSWORD = "your_password"     # Замените на ваш пароль
+# Получатели для разных типов писем
+RECIPIENTS_STATISTICS = [
+    "viatkina.kati@yandex.ru",
+    "manager@company.com"
+]
 
-# Email получателя (замените на реальный)
-RECIPIENT_EMAIL = "recipient@mail.ru"
+RECIPIENTS_SUBSIDIES = [
+    "viatkina.kati@yandex.ru",
+    "analyst@company.com"
+]
 
-# Дополнительные настройки
-ENABLE_SSL = True
-TIMEOUT = 30 
+# Настройки тем писем
+SUBJECT_STATISTICS = "Отчет о субсидиях"
+SUBJECT_SUBSIDY = "Информация о субсидии" 

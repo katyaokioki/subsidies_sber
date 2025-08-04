@@ -1,0 +1,1198 @@
+2025-08-02 18:41:37.773 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-02 18:42:07.396 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:42:07.649 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:42:07.881 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:42:10.325 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:42:16.317 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:42:16.431 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:42:16.432 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/98666835-3cc9-4d02-a939-a117b9110744?showBackButton=true&competitionType=0
+2025-08-02 18:42:30.402 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:42:32.857 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:42:32.858 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:43:11.934 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:43:12.207 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:43:12.420 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:43:17.764 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:43:25.789 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:43:26.410 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:43:26.411 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-02 18:43:40.366 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:43:42.367 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:43:42.368 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:44:18.966 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:44:19.203 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:44:19.357 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:44:24.424 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:44:30.630 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:44:30.705 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:44:30.705 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/086703e5-80bf-4826-80c0-b08ef84fe110?showBackButton=true&competitionType=0
+2025-08-02 18:44:43.310 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:44:44.856 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:44:44.857 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:45:23.656 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:45:23.890 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:45:24.029 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:45:28.261 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:45:35.534 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:45:35.633 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:45:35.634 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/4f5519c8-2519-4d7e-b6dd-15a91e881280?showBackButton=true&competitionType=0
+2025-08-02 18:45:50.437 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:45:52.594 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:45:52.594 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:46:31.528 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:46:31.754 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:46:31.930 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:46:34.874 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:46:41.377 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:46:41.966 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:46:41.966 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/5718c0fe-632d-480a-b8d6-50e2ff3ea7a5?showBackButton=true&competitionType=0
+2025-08-02 18:46:56.732 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:46:58.245 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:46:58.245 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:47:36.617 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:47:36.826 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:47:36.987 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:47:39.585 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:47:46.625 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:47:46.721 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:47:46.721 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/0bcf5e75-b85c-4c26-8915-5a20e5be997a?showBackButton=true&competitionType=0
+2025-08-02 18:48:00.401 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:48:02.755 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:48:02.756 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:48:41.829 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:48:42.067 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:48:42.236 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:48:45.120 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:48:51.500 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:48:51.576 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:48:51.576 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/361339b3-9c77-4dc8-bc52-b72907f4c7db?showBackButton=true&competitionType=0
+2025-08-02 18:49:06.176 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:49:08.582 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:49:08.583 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:49:47.892 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:49:48.123 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:49:48.311 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:49:51.343 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:49:57.284 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:49:57.389 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:49:57.389 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/fcbc7d8c-6607-4644-ac24-b2844a792aef?showBackButton=true&competitionType=0
+2025-08-02 18:50:11.665 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:50:13.583 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:50:13.583 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:51:03.709 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:51:03.996 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:51:04.274 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:51:07.129 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:51:15.993 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:51:16.122 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:51:16.123 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/988ed74e-17c0-4b01-8f13-e959284c387a?showBackButton=true&competitionType=0
+2025-08-02 18:51:23.455 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:51:25.707 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:51:25.708 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:51:46.921 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:51:47.024 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:51:47.145 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 18:51:52.355 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 18:51:58.426 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 18:51:58.518 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 18:51:58.518 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/d3007517-fbd0-437e-a89b-ec4814be1023?showBackButton=true&competitionType=0
+2025-08-02 18:52:03.459 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 18:52:05.460 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 18:52:05.461 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 18:52:16.174 | INFO     | parser_pdf.parser_main:parser_main:119 - Найдено 10 файлов для обработки
+2025-08-02 18:52:16.175 | INFO     | parser_pdf.parser_main:parser_main:125 - Собираю все возможные названия полей...
+2025-08-02 18:52:16.607 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:16.608 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:16.608 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Полное наименование отбора
+2025-08-02 18:52:16.608 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Краткое наименование отбора
+2025-08-02 18:52:16.608 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:16.608 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Краткое описание отбора
+2025-08-02 18:52:16.608 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Полное описание отбора
+2025-08-02 18:52:16.614 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:16.614 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Регулирующий документ
+2025-08-02 18:52:16.614 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:16.614 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:16.614 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок объявления победителей отбора
+2025-08-02 18:52:16.615 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:16.615 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:16.615 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:16.615 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:16.620 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:16.620 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:16.620 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:16.620 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:16.627 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:16.628 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:16.628 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:16.628 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:16.629 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:16.643 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:16.643 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:16.643 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:16.643 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:16.650 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:16.650 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:16.658 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:17.000 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:17.001 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:17.001 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:17.001 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:17.001 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:17.001 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:17.002 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:17.008 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:17.008 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:17.008 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:17.009 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:17.009 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:17.009 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:17.017 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:17.017 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:17.017 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:17.017 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:17.023 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:17.024 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:17.024 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:17.024 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:17.024 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:17.024 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:17.029 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:17.030 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:17.030 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:17.030 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:17.037 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:17.037 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:17.037 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Сопроводительное письмо за подписью руководителя участника конкурса (иного уполномоченного лица) (Ф
+2025-08-02 18:52:17.037 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Анкета участника конкурсного отбора (Форма 3);
+2025-08-02 18:52:17.044 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Опись документов (Форма 5).
+2025-08-02 18:52:17.044 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:17.050 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 18:52:17.415 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:17.415 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:17.415 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:17.415 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:17.415 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:17.421 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:17.421 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:17.421 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 18:52:17.422 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:17.422 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:17.422 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:17.422 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:17.422 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:17.422 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:17.435 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:17.435 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:17.435 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:17.435 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:17.444 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:17.444 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:17.444 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:17.449 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:17.450 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:17.491 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:17.492 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:17.492 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 18:52:17.498 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:17.498 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:17.504 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:17.504 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:17.511 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:17.516 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 18:52:17.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:17.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:17.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:17.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:17.866 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:17.871 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:17.871 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:17.871 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 18:52:17.871 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:17.871 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:17.871 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:17.872 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:17.872 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:17.872 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:17.881 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:17.881 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:17.881 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:17.881 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:17.889 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:17.889 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:17.890 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:17.896 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:17.896 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:18.531 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:18.532 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:18.532 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:18.539 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:18.539 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:18.548 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:18.549 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:18.549 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:18.556 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 18:52:18.927 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:18.927 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:18.927 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:18.928 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:18.928 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:18.934 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:18.934 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 18:52:18.934 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:18.934 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:18.934 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:18.934 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:18.935 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:18.935 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:18.943 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:18.944 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:18.944 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:18.944 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:18.951 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:18.951 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:18.952 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:18.958 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:18.958 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:18.994 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:18.995 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:18.995 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:19.001 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:19.001 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:19.008 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:19.009 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:19.009 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:19.025 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 18:52:19.395 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:19.395 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:19.395 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:19.395 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:19.395 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:19.396 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:19.400 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:19.400 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:19.400 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:19.400 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:19.400 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:19.401 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:19.401 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:19.408 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:19.408 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:19.408 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:19.408 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:19.414 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:19.414 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:19.414 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:19.423 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:19.423 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:19.430 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:19.430 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:19.431 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 18:52:19.431 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:19.431 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:19.444 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:19.444 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:19.444 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:19.816 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:19.816 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:19.816 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:19.816 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:19.816 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:19.816 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:19.817 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:19.817 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:19.821 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:19.822 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:19.822 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:19.822 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:19.826 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:19.826 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:19.827 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:19.827 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:19.833 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:19.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:19.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:19.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:19.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:19.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:19.841 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:19.841 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:19.841 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:19.841 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:19.849 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:19.850 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:19.850 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:20.202 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:20.202 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:20.202 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:20.202 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:20.202 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:20.202 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:20.202 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:20.206 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:20.206 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:20.207 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:20.207 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:20.207 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:20.210 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:20.211 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:20.211 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:20.211 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:20.217 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:20.217 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:20.217 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:20.223 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:20.223 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:20.224 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:20.224 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:20.227 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:20.227 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:20.233 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:20.234 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:20.234 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:20.593 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:20.593 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:20.593 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:20.594 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:20.594 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:20.594 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:20.594 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:20.598 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:20.598 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:20.599 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:20.599 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:20.599 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:20.603 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:20.604 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:20.604 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:20.604 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:20.610 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:20.610 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:20.616 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:20.617 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:20.625 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:20.625 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:20.625 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:20.625 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:20.626 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:20.633 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:20.633 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:20.634 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:20.998 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:20.998 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:20.998 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:20.998 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:20.998 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:20.999 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:21.003 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:21.003 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:21.003 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:21.003 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:21.003 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:21.003 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:21.004 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:21.007 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:21.008 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:21.008 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:21.008 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:21.014 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:21.015 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:21.015 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:21.015 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:21.015 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:21.015 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:21.015 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:21.019 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 18:52:21.019 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:21.019 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:21.027 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:21.028 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:21.028 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:21.035 | INFO     | parser_pdf.parser_main:parser_main:141 - Найдено 38 уникальных полей: ['Требования к участникам отбора', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Анкета участника конкурсного отбора (Форма 3);', 'Информация о критериях и порядке оценки заявок', 'Полное наименование отбора', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Предельный размер субсидии для одного получателя', 'Срок размещения результатов отбора', 'Порядок отзыва заявок', 'Срок объявления победителей отбора', 'Сопроводительное письмо за подписью руководителя участника конкурса (иного уполномоченного лица) (Ф', 'Необходимо привлечение софинансирования', 'Срок рассмотрения заявок', 'Порядок подачи заявок и требования к их содержанию и форме', 'Порядок внесения изменения в заявки', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Краткое наименование отбора', 'Опись документов (Форма 5).', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Срок оценки заявок', 'Шифр отбора', 'Организатор отбора', 'Порядок предоставления участникам отбора разъяснений положений объявления о', 'Результаты предоставления субсидии', 'Краткое описание отбора', 'Объем распределяемых средств в текущем отборе', 'Документация по отбору', 'Срок приема заявок', 'Количество победителей отбора', 'Срок определения победителей отбора', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Наименование отбора', 'Способ отбора', 'Порядок отклонения заявок', 'Основания для отклонения заявок', 'Регулирующий документ', 'Срок заключения соглашения', 'Полное описание отбора']
+2025-08-02 18:52:21.035 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-0540-62294-1-0023
+2025-08-02 18:52:21.449 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:21.449 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:21.449 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Полное наименование отбора
+2025-08-02 18:52:21.449 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Краткое наименование отбора
+2025-08-02 18:52:21.449 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:21.449 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Краткое описание отбора
+2025-08-02 18:52:21.449 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Полное описание отбора
+2025-08-02 18:52:21.454 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:21.455 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Регулирующий документ
+2025-08-02 18:52:21.455 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:21.455 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:21.455 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок объявления победителей отбора
+2025-08-02 18:52:21.455 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:21.455 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:21.455 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:21.455 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:21.460 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:21.460 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:21.460 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:21.460 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:21.470 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:21.470 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:21.470 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:21.471 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:21.471 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:21.485 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:21.485 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:21.485 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:21.486 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:21.493 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:21.493 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:21.502 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:21.512 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-073-60071-1-0019
+2025-08-02 18:52:21.864 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:21.864 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:21.865 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:21.865 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:21.865 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:21.865 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:21.865 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:21.869 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:21.870 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:21.870 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:21.870 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:21.870 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:21.871 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:21.877 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:21.877 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:21.878 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:21.878 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:21.885 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:21.885 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:21.885 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:21.885 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:21.885 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:21.886 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:21.892 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:21.893 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:21.893 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:21.893 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:21.900 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:21.900 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:21.900 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Сопроводительное письмо за подписью руководителя участника конкурса (иного уполномоченного лица) (Ф
+2025-08-02 18:52:21.900 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Анкета участника конкурсного отбора (Форма 3);
+2025-08-02 18:52:21.909 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Опись документов (Форма 5).
+2025-08-02 18:52:21.909 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:21.915 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 18:52:21.918 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-095-62412-1-0001
+2025-08-02 18:52:22.298 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:22.299 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:22.299 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:22.299 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:22.299 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:22.307 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:22.307 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:22.307 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 18:52:22.308 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:22.308 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:22.308 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:22.308 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:22.308 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:22.309 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:22.322 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:22.322 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:22.322 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:22.323 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:22.332 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:22.332 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:22.332 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:22.339 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:22.339 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:22.381 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:22.381 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:22.381 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 18:52:22.389 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:22.389 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:22.396 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:22.396 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:22.403 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:22.408 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 18:52:22.419 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-095-62412-1-0006
+2025-08-02 18:52:22.763 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:22.763 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:22.763 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:22.763 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:22.763 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:22.771 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:22.771 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:22.771 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 18:52:22.771 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:22.772 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:22.772 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:22.772 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:22.772 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:22.772 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:22.783 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:22.784 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:22.784 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:22.785 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:22.794 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:22.794 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:22.795 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:22.803 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:22.803 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:22.846 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:22.846 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:22.846 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:22.855 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:22.855 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:22.863 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:22.863 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:22.864 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:22.871 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 18:52:22.885 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-095-62412-1-0008
+2025-08-02 18:52:23.386 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:23.387 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:23.387 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:23.387 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:23.387 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:23.391 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:23.391 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 18:52:23.392 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:23.392 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:23.392 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:23.392 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:23.392 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:23.392 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:23.401 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:23.401 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:23.402 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:23.402 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:23.409 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:23.410 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:23.410 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:23.417 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:23.417 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:23.454 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:23.454 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:23.454 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:23.460 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:23.460 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:23.469 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:23.469 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:23.469 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:23.483 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 18:52:23.491 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-107-64160-1-0009
+2025-08-02 18:52:23.832 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:23.832 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:23.832 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:23.832 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:23.832 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:23.833 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:23.838 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:23.838 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:23.838 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:23.838 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:23.839 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:23.839 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:23.839 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:23.846 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:23.847 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:23.847 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:23.847 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:23.855 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:23.855 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:23.855 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:23.868 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:23.868 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:23.876 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:23.876 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:23.876 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 18:52:23.877 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:23.877 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:23.886 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:23.886 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:23.886 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:23.895 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-107-64320-2-0017
+2025-08-02 18:52:24.264 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:24.264 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:24.265 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:24.265 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:24.265 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:24.265 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:24.265 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:24.266 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:24.271 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:24.271 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:24.271 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:24.271 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:24.276 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:24.277 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:24.277 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:24.277 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:24.283 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:24.284 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:24.284 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:24.284 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:24.284 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:24.284 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:24.291 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:24.291 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:24.291 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:24.291 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:24.300 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:24.301 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:24.301 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:24.314 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-107-68866-1-0236
+2025-08-02 18:52:24.649 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:24.650 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:24.650 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:24.650 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:24.650 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:24.650 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:24.650 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:24.656 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:24.656 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:24.656 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:24.656 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:24.656 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:24.661 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:24.661 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:24.661 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:24.661 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:24.669 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:24.669 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:24.669 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:24.678 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:24.678 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:24.678 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:24.678 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:24.681 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:24.681 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:24.689 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:24.689 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:24.689 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:24.697 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-174-62687-2-0005
+2025-08-02 18:52:25.040 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:25.041 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:25.041 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:25.041 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:25.041 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:25.041 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:25.041 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:25.046 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:25.046 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:25.046 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:25.046 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:25.046 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:25.051 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:25.051 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:25.052 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:25.052 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:25.060 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:25.060 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:25.068 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:25.068 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:25.075 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:25.075 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:25.076 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 18:52:25.076 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:25.076 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:25.083 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:25.084 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:25.084 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:25.094 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-730-65411-1-0002
+2025-08-02 18:52:25.468 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 18:52:25.468 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 18:52:25.468 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 18:52:25.468 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 18:52:25.469 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 18:52:25.469 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 18:52:25.474 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 18:52:25.474 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 18:52:25.474 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 18:52:25.475 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 18:52:25.475 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 18:52:25.475 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 18:52:25.475 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 18:52:25.479 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 18:52:25.479 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 18:52:25.479 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 18:52:25.479 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 18:52:25.485 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 18:52:25.486 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 18:52:25.486 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 18:52:25.486 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 18:52:25.486 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 18:52:25.486 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 18:52:25.486 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 18:52:25.491 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 18:52:25.491 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 18:52:25.491 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 18:52:25.497 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 18:52:25.498 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 18:52:25.498 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 18:52:25.650 | INFO     | parser_pdf.parser_main:parser_main:205 - Данные сохранены в файл parsed_subsidies_data.xlsx
+2025-08-02 18:52:25.650 | INFO     | parser_pdf.parser_main:parser_main:206 - Всего записей: 10
+2025-08-02 18:52:25.651 | INFO     | parser_pdf.parser_main:parser_main:207 - DataFrame имеет размер: (10, 40)
+2025-08-02 18:52:25.651 | INFO     | parser_pdf.parser_main:parser_main:210 - Колонки в DataFrame: ['Требования к участникам отбора', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Полное наименование отбора', 'Предельный размер субсидии для одного получателя', 'Порядок отзыва заявок', 'Срок объявления победителей отбора', 'Необходимо привлечение софинансирования', 'Срок рассмотрения заявок', 'Порядок подачи заявок и требования к их содержанию и форме', 'Порядок внесения изменения в заявки', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Краткое наименование отбора', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Шифр отбора', 'Организатор отбора', 'Результаты предоставления субсидии', 'Краткое описание отбора', 'Объем распределяемых средств в текущем отборе', 'Документация по отбору', 'Срок приема заявок', 'Количество победителей отбора', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Способ отбора', 'Порядок отклонения заявок', 'Основания для отклонения заявок', 'Регулирующий документ', 'Срок заключения соглашения', 'Полное описание отбора', 'source_file', 'file_path', 'Анкета участника конкурсного отбора (Форма 3);', 'Информация о критериях и порядке оценки заявок', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Срок размещения результатов отбора', 'Сопроводительное письмо за подписью руководителя участника конкурса (иного уполномоченного лица) (Ф', 'Опись документов (Форма 5).', 'Срок определения победителей отбора', 'Наименование отбора', 'Срок оценки заявок', 'Порядок предоставления участникам отбора разъяснений положений объявления о']
+2025-08-02 18:52:25.651 | INFO     | parser_pdf.parser_main:parser_main:213 - Первые строки данных:
+2025-08-02 19:38:04.108 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-02 19:38:17.531 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:38:17.687 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:38:17.877 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:38:20.692 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 19:38:27.088 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 19:38:27.231 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 19:38:27.232 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-02 19:38:32.735 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 19:38:34.626 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 19:38:34.627 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 19:38:53.244 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:38:53.349 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:38:53.512 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:38:57.700 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 19:39:03.052 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 19:39:03.897 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 19:39:03.898 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-02 19:39:10.957 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 19:39:13.388 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 19:39:13.388 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 19:39:21.898 | INFO     | parser_pdf.parser_main:parser_main:119 - Найдено 2 файлов для обработки
+2025-08-02 19:39:21.898 | INFO     | parser_pdf.parser_main:parser_main:125 - Собираю все возможные названия полей...
+2025-08-02 19:39:22.424 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:39:22.424 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:39:22.424 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:39:22.425 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:39:22.425 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:39:22.428 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:39:22.428 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:39:22.429 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 19:39:22.429 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 19:39:22.429 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:39:22.429 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:39:22.429 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:39:22.429 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:39:22.429 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:39:22.436 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:39:22.436 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:39:22.436 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:39:22.436 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:39:22.444 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:39:22.444 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:39:22.452 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 19:39:22.452 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:39:22.453 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:39:22.464 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:39:22.464 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:39:22.465 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 19:39:22.465 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:39:22.472 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:39:22.485 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:39:22.486 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:39:22.499 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 19:39:22.882 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:39:22.882 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:39:22.882 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:39:22.882 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:39:22.883 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:39:22.883 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:39:22.883 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:39:22.888 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:39:22.888 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:39:22.888 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:39:22.889 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:39:22.889 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:39:22.893 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:39:22.893 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:39:22.894 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:39:22.894 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:39:22.902 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:39:22.903 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:39:22.910 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:39:22.910 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:39:22.919 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:39:22.919 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:39:22.920 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 19:39:22.920 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:39:22.920 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:39:22.929 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:39:22.929 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:39:22.930 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 19:39:22.943 | INFO     | parser_pdf.parser_main:parser_main:141 - Найдено 29 уникальных полей: ['Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Срок оценки заявок', 'Порядок отзыва заявок', 'Порядок предоставления участникам отбора разъяснений положений объявления о', 'Срок заключения соглашения', 'Результаты предоставления субсидии', 'Порядок подачи заявок и требования к их содержанию и форме', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Порядок отклонения заявок', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Срок рассмотрения заявок', 'Основания для отклонения заявок', 'Предельный размер субсидии для одного получателя', 'Наименование отбора', 'Срок определения победителей отбора', 'Необходимо привлечение софинансирования', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Требования к участникам отбора', 'Срок размещения результатов отбора', 'Организатор отбора', 'Количество победителей отбора', 'Срок приема заявок', 'Шифр отбора', 'Способ отбора', 'Документация по отбору', 'Объем распределяемых средств в текущем отборе', 'Порядок внесения изменения в заявки', 'Информация о критериях и порядке оценки заявок']
+2025-08-02 19:39:22.943 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-0540-62294-1-0023
+2025-08-02 19:39:23.305 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:39:23.305 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:39:23.305 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:39:23.305 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:39:23.306 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:39:23.310 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:39:23.310 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:39:23.310 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 19:39:23.310 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 19:39:23.310 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:39:23.311 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:39:23.311 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:39:23.311 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:39:23.311 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:39:23.318 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:39:23.318 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:39:23.318 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:39:23.318 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:39:23.325 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:39:23.326 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:39:23.332 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 19:39:23.333 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:39:23.333 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:39:23.340 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:39:23.340 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:39:23.340 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 19:39:23.340 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:39:23.345 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:39:23.354 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:39:23.354 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:39:23.363 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 19:39:23.375 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-174-62687-2-0005
+2025-08-02 19:39:23.739 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:39:23.739 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:39:23.739 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:39:23.739 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:39:23.739 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:39:23.740 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:39:23.740 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:39:23.744 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:39:23.745 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:39:23.745 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:39:23.745 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:39:23.745 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:39:23.750 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:39:23.750 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:39:23.751 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:39:23.751 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:39:23.761 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:39:23.761 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:39:23.772 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:39:23.773 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:39:23.787 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:39:23.787 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:39:23.788 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 19:39:23.788 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:39:23.789 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:39:23.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:39:23.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:39:23.801 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 19:39:23.819 | INFO     | parser_pdf.parser_main:parser_main:196 - None
+2025-08-02 19:39:23.992 | INFO     | parser_pdf.parser_main:parser_main:206 - Данные сохранены в файл parsed_subsidies_data.xlsx
+2025-08-02 19:39:23.992 | INFO     | parser_pdf.parser_main:parser_main:207 - Всего записей: 2
+2025-08-02 19:39:23.992 | INFO     | parser_pdf.parser_main:parser_main:208 - DataFrame имеет размер: (2, 31)
+2025-08-02 19:39:23.993 | INFO     | parser_pdf.parser_main:parser_main:211 - Колонки в DataFrame: ['Срок оценки заявок', 'Порядок отзыва заявок', 'Порядок предоставления участникам отбора разъяснений положений объявления о', 'Срок заключения соглашения', 'Результаты предоставления субсидии', 'Порядок подачи заявок и требования к их содержанию и форме', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Порядок отклонения заявок', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Срок рассмотрения заявок', 'Основания для отклонения заявок', 'Предельный размер субсидии для одного получателя', 'Наименование отбора', 'Срок определения победителей отбора', 'Необходимо привлечение софинансирования', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Срок размещения результатов отбора', 'Организатор отбора', 'Количество победителей отбора', 'Срок приема заявок', 'Шифр отбора', 'Способ отбора', 'Документация по отбору', 'Объем распределяемых средств в текущем отборе', 'Порядок внесения изменения в заявки', 'Информация о критериях и порядке оценки заявок', 'source_file', 'file_path', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Требования к участникам отбора']
+2025-08-02 19:39:23.993 | INFO     | parser_pdf.parser_main:parser_main:214 - Первые строки данных:
+2025-08-02 19:44:39.029 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-02 19:44:58.659 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:44:58.839 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:44:59.023 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:45:03.309 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 19:45:09.389 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 19:45:09.527 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 19:45:09.528 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-02 19:45:17.446 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 19:45:19.582 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 19:45:19.583 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 19:45:44.819 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:45:45.062 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:45:45.221 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:45:49.861 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 19:45:56.264 | INFO     | download.download_main:download_main:106 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 19:45:56.338 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 19:45:56.339 | INFO     | download.download_main:download_main:112 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-02 19:46:04.231 | INFO     | download.download_main:download_main:130 - кликнули
+2025-08-02 19:46:06.156 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 19:46:06.156 | INFO     | download.download_main:download_main:144 - нажали на документы
+2025-08-02 19:46:13.235 | INFO     | parser_pdf.parser_main:parser_main:119 - Найдено 2 файлов для обработки
+2025-08-02 19:46:13.236 | INFO     | parser_pdf.parser_main:parser_main:125 - Собираю все возможные названия полей...
+2025-08-02 19:46:13.753 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:46:13.753 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:46:13.754 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:46:13.754 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:46:13.754 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:46:13.758 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:46:13.758 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:46:13.758 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 19:46:13.758 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 19:46:13.759 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:46:13.759 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:46:13.759 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:46:13.759 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:46:13.759 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:46:13.769 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:46:13.770 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:46:13.770 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:46:13.770 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:46:13.779 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:46:13.779 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:46:13.791 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 19:46:13.791 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:46:13.791 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:46:13.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:46:13.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:46:13.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 19:46:13.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:46:13.805 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:46:13.815 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:46:13.815 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:46:13.825 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 19:46:14.196 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:46:14.196 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:46:14.196 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:46:14.196 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:46:14.196 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:46:14.196 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:46:14.197 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:46:14.201 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:46:14.201 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:46:14.201 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:46:14.201 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:46:14.201 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:46:14.206 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:46:14.206 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:46:14.206 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:46:14.206 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:46:14.216 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:46:14.217 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:46:14.225 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:46:14.226 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:46:14.236 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:46:14.237 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:46:14.237 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 19:46:14.238 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:46:14.238 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:46:14.249 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:46:14.249 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:46:14.250 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 19:46:14.264 | INFO     | parser_pdf.parser_main:parser_main:141 - Найдено 29 уникальных полей: ['Порядок предоставления участникам отбора разъяснений положений объявления о', 'Срок приема заявок', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Срок размещения результатов отбора', 'Срок определения победителей отбора', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Срок оценки заявок', 'Требования к участникам отбора', 'Предельный размер субсидии для одного получателя', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Шифр отбора', 'Объем распределяемых средств в текущем отборе', 'Порядок отзыва заявок', 'Информация о критериях и порядке оценки заявок', 'Результаты предоставления субсидии', 'Организатор отбора', 'Порядок отклонения заявок', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Документация по отбору', 'Количество победителей отбора', 'Основания для отклонения заявок', 'Наименование отбора', 'Необходимо привлечение софинансирования', 'Срок рассмотрения заявок', 'Порядок подачи заявок и требования к их содержанию и форме', 'Срок заключения соглашения', 'Способ отбора', 'Порядок внесения изменения в заявки']
+2025-08-02 19:46:14.264 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-0540-62294-1-0023
+2025-08-02 19:46:14.635 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:46:14.635 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:46:14.635 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:46:14.635 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:46:14.635 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:46:14.639 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:46:14.639 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:46:14.639 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 19:46:14.640 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 19:46:14.640 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:46:14.640 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:46:14.640 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:46:14.640 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:46:14.640 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:46:14.648 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:46:14.648 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:46:14.648 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:46:14.648 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:46:14.656 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:46:14.656 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:46:14.664 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 19:46:14.665 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:46:14.665 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:46:14.674 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:46:14.674 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:46:14.674 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 19:46:14.675 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:46:14.679 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:46:14.689 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:46:14.689 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:46:14.700 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 19:46:14.710 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-174-62687-2-0005
+2025-08-02 19:46:15.077 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:46:15.077 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:46:15.077 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:46:15.077 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:46:15.077 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:46:15.077 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:46:15.078 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:46:15.081 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:46:15.082 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:46:15.082 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:46:15.082 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:46:15.082 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:46:15.086 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:46:15.086 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:46:15.086 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:46:15.087 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:46:15.094 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:46:15.095 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:46:15.104 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:46:15.105 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:46:15.112 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:46:15.113 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:46:15.113 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 19:46:15.113 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:46:15.114 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:46:15.124 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:46:15.124 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:46:15.124 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 19:46:15.141 | INFO     | parser_pdf.parser_main:parser_main:196 - {'22-0540-62294-1-0023': 'https://promote.budget.gov.ru/public/minfin/activity', '22-174-62687-2-0005': 'https://promote.budget.gov.ru/public/minfin/activity'}
+2025-08-02 19:46:15.141 | INFO     | parser_pdf.parser_main:parser_main:199 - Добавляю ссылки из словаря (2 записей)
+2025-08-02 19:46:15.144 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 19:46:15.145 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 19:46:15.146 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:66 - Добавлено ссылок: 2 из 2 записей
+2025-08-02 19:46:15.257 | INFO     | parser_pdf.parser_main:parser_main:206 - Данные сохранены в файл parsed_subsidies_data.xlsx
+2025-08-02 19:46:15.257 | INFO     | parser_pdf.parser_main:parser_main:207 - Всего записей: 2
+2025-08-02 19:46:15.257 | INFO     | parser_pdf.parser_main:parser_main:208 - DataFrame имеет размер: (2, 32)
+2025-08-02 19:46:15.258 | INFO     | parser_pdf.parser_main:parser_main:211 - Колонки в DataFrame: ['Порядок предоставления участникам отбора разъяснений положений объявления о', 'Срок приема заявок', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Срок размещения результатов отбора', 'Срок определения победителей отбора', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Срок оценки заявок', 'Предельный размер субсидии для одного получателя', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Шифр отбора', 'Объем распределяемых средств в текущем отборе', 'Порядок отзыва заявок', 'Информация о критериях и порядке оценки заявок', 'Результаты предоставления субсидии', 'Организатор отбора', 'Порядок отклонения заявок', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Документация по отбору', 'Количество победителей отбора', 'Основания для отклонения заявок', 'Наименование отбора', 'Необходимо привлечение софинансирования', 'Срок рассмотрения заявок', 'Порядок подачи заявок и требования к их содержанию и форме', 'Срок заключения соглашения', 'Способ отбора', 'Порядок внесения изменения в заявки', 'source_file', 'file_path', 'Требования к участникам отбора', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'ссылка']
+2025-08-02 19:46:15.258 | INFO     | parser_pdf.parser_main:parser_main:214 - Первые строки данных:
+2025-08-02 19:51:35.665 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-02 19:51:56.349 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:51:56.457 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:51:56.627 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:51:59.315 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 19:53:00.650 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-02 19:53:20.019 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:53:20.164 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:53:20.403 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:53:23.546 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 19:53:30.220 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 19:53:30.371 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 19:53:30.372 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0
+2025-08-02 19:53:38.446 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-02 19:53:40.122 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 19:53:40.123 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-02 19:54:08.158 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:54:08.404 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:54:08.568 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:54:12.076 | INFO     | download.track:insert:40 - шифр вставили
+2025-08-02 19:54:16.512 | INFO     | download.download_main:download_main:105 - текущий после серча https://promote.budget.gov.ru/public/minfin/activity
+2025-08-02 19:54:17.225 | INFO     | download.track:get_href:168 - ссылка успешно получена
+2025-08-02 19:54:17.226 | INFO     | download.download_main:download_main:111 - https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0
+2025-08-02 19:54:26.188 | INFO     | download.download_main:download_main:129 - кликнули
+2025-08-02 19:54:28.058 | INFO     | download.track:get_treb:100 - нажали на объявления и протоколы
+2025-08-02 19:54:28.060 | INFO     | download.download_main:download_main:145 - нажали на документы
+2025-08-02 19:54:37.339 | INFO     | parser_pdf.parser_main:parser_main:119 - Найдено 2 файлов для обработки
+2025-08-02 19:54:37.343 | INFO     | parser_pdf.parser_main:parser_main:125 - Собираю все возможные названия полей...
+2025-08-02 19:54:37.890 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:54:37.890 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:54:37.890 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:54:37.891 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:54:37.891 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:54:37.895 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:54:37.895 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:54:37.895 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 19:54:37.895 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 19:54:37.895 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:54:37.896 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:54:37.896 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:54:37.896 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:54:37.896 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:54:37.903 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:54:37.903 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:54:37.903 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:54:37.903 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:54:37.910 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:54:37.911 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:54:37.919 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 19:54:37.919 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:54:37.919 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:54:37.930 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:54:37.931 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:54:37.931 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 19:54:37.931 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:54:37.937 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:54:37.948 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:54:37.948 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:54:37.962 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 19:54:38.337 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:54:38.337 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:54:38.337 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:54:38.337 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:54:38.337 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:54:38.338 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:54:38.338 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:54:38.342 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:54:38.343 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:54:38.343 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:54:38.343 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:54:38.343 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:54:38.347 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:54:38.348 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:54:38.348 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:54:38.348 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:54:38.358 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:54:38.358 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:54:38.366 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:54:38.367 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:54:38.379 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:54:38.379 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:54:38.379 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 19:54:38.380 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:54:38.380 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:54:38.394 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:54:38.395 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:54:38.395 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 19:54:38.410 | INFO     | parser_pdf.parser_main:parser_main:141 - Найдено 29 уникальных полей: ['Срок определения победителей отбора', 'Наименование отбора', 'Организатор отбора', 'Требования к участникам отбора', 'Срок оценки заявок', 'Срок приема заявок', 'Порядок подачи заявок и требования к их содержанию и форме', 'Шифр отбора', 'Информация о критериях и порядке оценки заявок', 'Объем распределяемых средств в текущем отборе', 'Срок заключения соглашения', 'Порядок отзыва заявок', 'Количество победителей отбора', 'Результаты предоставления субсидии', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Порядок отклонения заявок', 'Предельный размер субсидии для одного получателя', 'Порядок внесения изменения в заявки', 'Необходимо привлечение софинансирования', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Основания для отклонения заявок', 'Порядок предоставления участникам отбора разъяснений положений объявления о', 'Срок рассмотрения заявок', 'Срок размещения результатов отбора', 'Документация по отбору', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'Способ отбора']
+2025-08-02 19:54:38.411 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-0540-62294-1-0023
+2025-08-02 19:54:38.799 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:54:38.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:54:38.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:54:38.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:54:38.800 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:54:38.804 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:54:38.804 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:54:38.804 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок оценки заявок
+2025-08-02 19:54:38.804 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок определения победителей отбора
+2025-08-02 19:54:38.804 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:54:38.804 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:54:38.804 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:54:38.804 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:54:38.805 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:54:38.812 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:54:38.812 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:54:38.812 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:54:38.813 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:54:38.823 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:54:38.823 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:54:38.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отзыва заявок
+2025-08-02 19:54:38.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:54:38.834 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:54:38.845 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:54:38.845 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:54:38.846 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о
+2025-08-02 19:54:38.846 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:54:38.852 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:54:38.864 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:54:38.864 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:54:38.877 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Информация о критериях и порядке оценки заявок
+2025-08-02 19:54:38.893 | INFO     | parser_pdf.parser_main:parser_main:146 - Обрабатываю файл: 22-174-62687-2-0005
+2025-08-02 19:54:39.306 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Основная информация
+2025-08-02 19:54:39.307 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Шифр отбора
+2025-08-02 19:54:39.307 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Наименование отбора
+2025-08-02 19:54:39.307 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Способ отбора
+2025-08-02 19:54:39.307 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Организатор отбора
+2025-08-02 19:54:39.307 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок приема заявок
+2025-08-02 19:54:39.307 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок рассмотрения заявок
+2025-08-02 19:54:39.311 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок размещения результатов отбора
+2025-08-02 19:54:39.311 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Срок заключения соглашения
+2025-08-02 19:54:39.311 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Условия признания победителя отбора уклонившимся от заключения соглашения
+2025-08-02 19:54:39.312 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Необходимо привлечение софинансирования
+2025-08-02 19:54:39.312 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Результаты предоставления субсидии
+2025-08-02 19:54:39.316 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Распределение средств
+2025-08-02 19:54:39.316 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Объем распределяемых средств в текущем отборе
+2025-08-02 19:54:39.316 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Предельный размер субсидии для одного получателя
+2025-08-02 19:54:39.316 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Количество победителей отбора
+2025-08-02 19:54:39.325 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Порядок проведения
+2025-08-02 19:54:39.325 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок подачи заявок и требования к их содержанию и форме
+2025-08-02 19:54:39.333 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок внесения изменения в заявки
+2025-08-02 19:54:39.334 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок рассмотрения заявок на предмет их соответствия установленным требованиям
+2025-08-02 19:54:39.344 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок отклонения заявок
+2025-08-02 19:54:39.344 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Основания для отклонения заявок
+2025-08-02 19:54:39.345 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора
+2025-08-02 19:54:39.345 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Документация по отбору
+2025-08-02 19:54:39.345 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Нормативный правовой акт, определяющий правила предоставления субсидии
+2025-08-02 19:54:39.360 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:62 - Найден раздел: Критерии рассмотрения и оценки заявок
+2025-08-02 19:54:39.361 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Перечень документов, предоставляемых для подтверждения соответствия требованиям
+2025-08-02 19:54:39.361 | DEBUG    | parser_pdf.parser_pdf:parser_pdf:72 - Найден подраздел: Требования к участникам отбора
+2025-08-02 19:54:39.382 | INFO     | parser_pdf.parser_main:parser_main:196 - {'22-0540-62294-1-0023': 'https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1', '22-174-62687-2-0005': 'https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1'}
+2025-08-02 19:54:39.382 | INFO     | parser_pdf.parser_main:parser_main:199 - Добавляю ссылки из словаря (2 записей)
+2025-08-02 19:54:39.385 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-0540-62294-1-0023: https://promote.budget.gov.ru/public/minfin/selection/view/9d5d4887-a8ac-47b8-bf0e-d46e3a98f26a?showBackButton=true&competitionType=0&tab=1
+2025-08-02 19:54:39.386 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:61 - Добавлена ссылка для шифра 22-174-62687-2-0005: https://promote.budget.gov.ru/public/minfin/selection/view/ed782579-be1b-42c7-b23f-30137e5e27b4?showBackButton=true&competitionType=0&tab=1
+2025-08-02 19:54:39.387 | INFO     | parser_pdf.parser_main:add_links_to_dataframe:66 - Добавлено ссылок: 2 из 2 записей
+2025-08-02 19:54:39.515 | INFO     | parser_pdf.parser_main:parser_main:206 - Данные сохранены в файл parsed_subsidies_data.xlsx
+2025-08-02 19:54:39.515 | INFO     | parser_pdf.parser_main:parser_main:207 - Всего записей: 2
+2025-08-02 19:54:39.515 | INFO     | parser_pdf.parser_main:parser_main:208 - DataFrame имеет размер: (2, 32)
+2025-08-02 19:54:39.516 | INFO     | parser_pdf.parser_main:parser_main:211 - Колонки в DataFrame: ['Срок определения победителей отбора', 'Наименование отбора', 'Организатор отбора', 'Срок оценки заявок', 'Срок приема заявок', 'Порядок подачи заявок и требования к их содержанию и форме', 'Шифр отбора', 'Информация о критериях и порядке оценки заявок', 'Объем распределяемых средств в текущем отборе', 'Срок заключения соглашения', 'Порядок отзыва заявок', 'Количество победителей отбора', 'Результаты предоставления субсидии', 'Нормативный правовой акт, определяющий правила предоставления субсидии', 'Порядок отклонения заявок', 'Предельный размер субсидии для одного получателя', 'Порядок внесения изменения в заявки', 'Необходимо привлечение софинансирования', 'Условия признания победителя отбора уклонившимся от заключения соглашения', 'Порядок рассмотрения заявок на предмет их соответствия установленным требованиям', 'Основания для отклонения заявок', 'Порядок предоставления участникам отбора разъяснений положений объявления о', 'Срок рассмотрения заявок', 'Срок размещения результатов отбора', 'Документация по отбору', 'Перечень документов, предоставляемых для подтверждения соответствия требованиям', 'Способ отбора', 'source_file', 'file_path', 'Требования к участникам отбора', 'Порядок предоставления участникам отбора разъяснений положений объявления о проведении отбора', 'ссылка']
+2025-08-02 19:54:39.516 | INFO     | parser_pdf.parser_main:parser_main:214 - Первые строки данных:
+2025-08-02 19:55:29.862 | INFO     | download.download_main:download_main:34 - Парсер запущен
+2025-08-02 19:55:49.901 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:55:50.124 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/
+2025-08-02 19:55:50.309 | INFO     | download.download_main:download_main:56 - открыли ttps://promote.budget.gov.ru/

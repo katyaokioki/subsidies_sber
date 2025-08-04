@@ -48,7 +48,7 @@ def test_formatting():
         
         # Тестируем форматирование письма 2: Статистика
         print("\n📊 Тестируем форматирование письма 2: Статистика")
-        html_content_2 = statistic(cl)
+        html_content_2 = statistic(cl, df)
         save_html_to_file(html_content_2, 'test_letter_2_statistics.html')
         
         # Тестируем форматирование письма 3: Список неподходящих субсидий
